@@ -1,0 +1,44 @@
+Bebel XII Gemeinsam — Produktionsversion für IONOS
+====================================================
+
+Inhalt dieses Ordners:
+  index.html        Startseite
+  impressum.html    Impressum
+  datenschutz.html  Datenschutzerklärung
+  styles.css        Stylesheet (alle Seiten)
+  fonts/            (optional) Archivo-Schriftdateien, siehe unten
+
+Veröffentlichen bei IONOS:
+  1. Im IONOS-Kundenbereich: Webspace zur Domain bebel-12-gemeinschaft.de einrichten.
+  2. SSL-Zertifikat aktivieren (bei IONOS inklusive) — Seite nur über https ausliefern.
+  3. Alle Dateien dieses Ordners per SFTP/Datei-Manager in das Web-Stammverzeichnis hochladen.
+  4. NIEMALS die interne Excel-Liste oder andere Unterlagen mit Namen hochladen.
+
+Schrift (optional, empfohlen):
+  Die Seite nutzt die Schrift "Archivo" mit System-Fallback. Für das Original-
+  Schriftbild: Archivo (Gewichte 400, 600, 800) als woff2 herunterladen
+  (https://fonts.google.com/specimen/Archivo -> Download, oder google-webfonts-helper)
+  und hier ablegen als:
+    fonts/archivo-regular.woff2
+    fonts/archivo-semibold.woff2
+    fonts/archivo-extrabold.woff2
+  Kein Eintrag nötig — styles.css verweist bereits darauf. Ohne die Dateien
+  wird automatisch die Systemschrift verwendet (kein Fehler).
+
+Stand der Wechselrichter pflegen:
+  In index.html sind die Kacheln WR 1-35 einfache HTML-Blöcke. Wird ein
+  weiterer Beteiligter validiert (und stimmt der Darstellung zu):
+  - seine Kachel von  <a class="wr" ...>WR n ... Kontakt gesucht</a>
+    ändern in         <span class="wr bekannt" ...><b>WR n</b><small>Bekannt</small></span>
+  - die Zahlen im Abschnitt "Stand der Kontaktaufnahme" anpassen
+    (Überschrift, Balkenbreite in %, Legende)
+  - die Nummer aus dem Auswahlfeld im Kontaktformular entfernen.
+
+Hinweis: Kein Cookie, kein Tracking, keine externen Dienste. Das Kontakt-
+formular versendet über das E-Mail-Programm der Besucher (mailto).
+
+Vor Veröffentlichung prüfen:
+  - IONOS-AVV (Auftragsverarbeitungsvertrag) im Kundenkonto abschließen/bestätigen.
+  - Löschfrist der Server-Logfiles im eigenen IONOS-Vertrag prüfen.
+  - Zustimmungen der grün markierten Beteiligten zur Statusanzeige schriftlich dokumentieren.
+  - Anlagendaten (MaStR-Nr., Leistung, Inbetriebnahme, Beteiligtenzahl) gegen Unterlagen prüfen.
