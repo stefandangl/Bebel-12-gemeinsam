@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://bebel-12-gemeinschaft.de/sitemap.xml
