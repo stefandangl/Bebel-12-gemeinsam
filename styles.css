@@ -1,9 +1,9 @@
 /* Bebel XII Gemeinsam — Produktions-Stylesheet (abgeleitet vom Modernist-Designsystem) */
-/* Schrift: Archivo lokal einbinden — Dateien nach produktion/fonts/ legen.
+/* Schrift: Archivo lokal eingebunden — die woff2-Dateien liegen im Repo-Root.
    Fehlen die Dateien, greift automatisch die Systemschrift. */
-@font-face { font-family: "Archivo"; src: url("fonts/archivo-regular.woff2") format("woff2"); font-weight: 400; font-display: swap; }
-@font-face { font-family: "Archivo"; src: url("fonts/archivo-semibold.woff2") format("woff2"); font-weight: 600; font-display: swap; }
-@font-face { font-family: "Archivo"; src: url("fonts/archivo-extrabold.woff2") format("woff2"); font-weight: 800; font-display: swap; }
+@font-face { font-family: "Archivo"; src: url("archivo-regular.woff2") format("woff2"); font-weight: 400; font-display: swap; }
+@font-face { font-family: "Archivo"; src: url("archivo-semibold.woff2") format("woff2"); font-weight: 600; font-display: swap; }
+@font-face { font-family: "Archivo"; src: url("archivo-extrabold.woff2") format("woff2"); font-weight: 800; font-display: swap; }
 
 :root {
   --bg: #f5f6f7;
